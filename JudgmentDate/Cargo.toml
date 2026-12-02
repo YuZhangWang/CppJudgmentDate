@@ -1,0 +1,12 @@
+# @author: YuZhangWang
+# @date: 2022-06-06 04:15:24
+# @link: https://yuzhang.wang/
+
+[package]
+name = "JudgmentDate"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
