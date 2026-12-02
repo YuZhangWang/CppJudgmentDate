@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/83JudgmentDate` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppJudgmentDate`](https://github.com/YuZhangWang/CppJudgmentDate) |
-| 配套博客 | [Judgment Date](https://yuzhang.wang/project-cpp-judgment-date/) |
+| 配套博客 | [Judgment Date](https://yuzhang.wang/209-cpp-judgment-date/) |
 
 ## 目录结构
 
@@ -133,7 +133,7 @@ fn main() {
 
 ## 相关文章
 
-- 博客文章：[Judgment Date](https://yuzhang.wang/project-cpp-judgment-date/)
+- 博客文章：[Judgment Date](https://yuzhang.wang/209-cpp-judgment-date/)
 - GitHub 仓库：[CppJudgmentDate](https://github.com/YuZhangWang/CppJudgmentDate)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
